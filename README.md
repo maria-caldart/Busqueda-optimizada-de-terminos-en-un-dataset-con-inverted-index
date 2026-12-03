@@ -1,4 +1,4 @@
-# Lab 5 · Búsqueda rápida con índice invertido
+# Búsqueda rápida con índice invertido
 
 Notebook: `05cranfield_search.ipynb`
 Autores: Daniel Lagos y Maria Caldart
